@@ -1,0 +1,10 @@
+import dotenv from 'dotenv';
+import { resolve } from 'path';
+dotenv.config({ path: resolve('./src/config/config.env') });
+export const PORT = process.env.PORT;
+export const SECRET_KEY = process.env.SECRET_KEY;
+export const MONGO_CONNECTION = process.env.MONGO_CONNECTION;
+export const NODE_ENV = process.env.NODE_ENV;
+export const SALT_ROUND = +process.env.SALT_ROUND;
+export const JWT_SECRET = process.env.JWT_SECRET;
+export const ENCRYPT_SECRET_KEY = process.env.ENCRYPT_SECRET_KEY;
