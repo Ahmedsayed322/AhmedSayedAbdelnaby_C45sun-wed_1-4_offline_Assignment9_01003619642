@@ -5,6 +5,15 @@ const noteSchema = new Schema(
     title: {
       type: String,
       required: true,
+      validate: {
+        validator(val) {
+          if (val === val.toUpperCase()) {
+            return false;
+          }
+          return true;
+        },
+        message: 'title cannot be entirely uppercase',
+      },
     },
     content: {
       type: String,

@@ -1,7 +1,5 @@
 var longestCommonPrefix = function (strs = ['flower', 'flow', 'flight']) {
   let s = strs[0];
-  strs = strs.sort();
-
   let opt = '';
   if (strs.length === 1) return s;
   for (let i = 0; i < s.length; i++) {
